@@ -1,23 +1,23 @@
 repo name, weeks since main merge, weeks since dev merge
 PreloadJS,430,-1
-pixi.js,568,613
+pixi.js,569,613
 EaselJS,430,-1
 SoundJS,430,-1
 TweenJS,430,-1
-Bellhop,5,5
+Bellhop,6,6
 grunt-createjs-manifests,604,-1
-SpringRoll,5,7
+SpringRoll,6,8
 grunt-springroll-helper,608,-1
 springroll.io,103,103
 SpringRollTheme,591,-1
 SpringRollStudio,103,103
 grunt-springroll,327,-1
-grunt-simple-version,607,-1
-grunt-concat-json,536,-1
+grunt-simple-version,608,-1
+grunt-concat-json,537,-1
 springroll-update,611,-1
-LoggingService,573,-1
+LoggingService,574,-1
 SpringRollTemplate,433,-1
-grunt-springroll-sound,607,-1
+grunt-springroll-sound,608,-1
 grunt-springroll-download,584,-1
 EaselJSLearningGameTemplate,574,-1
 Keyboard,269,-1
@@ -25,7 +25,7 @@ HTML5-Storybook,604,-1
 SpringRollConnect,192,348
 EaselJSGameTemplate,433,-1
 FlashToolkit,522,-1
-PhaserGameTemplate,601,-1
+PhaserGameTemplate,602,-1
 Cursor,591,-1
 image-tiler,582,-1
 HaxeGameTemplate,593,-1
@@ -35,17 +35,17 @@ grunt-springroll-app,-1,-1
 cordova-plugin-xapkreader,586,-1
 SpringRoll.github.io,256,-1
 SpringrollNativeAudioPlugin,536,-1
-cordova-plugin-nativeaudio,522,587
+cordova-plugin-nativeaudio,523,588
 containgamehelper,529,-1
 SpringRoll-MediaStream,499,-1
 library-grunt,589,-1
-springroll-pixi-display,503,-1
-springroll-pixi-animate,502,-1
+springroll-pixi-display,504,-1
+springroll-pixi-animate,503,-1
 HammerSpace,476,491
-Springroll-Seed,5,-1
+Springroll-Seed,6,-1
 springroll-io-demo-game,113,-1
 springroll.io.v1,429,-1
 springroll-haxe,402,-1
-springroll-io-safe-scale-manager-demo,351,-1
-Automated-QA,5,5
-Last Updated,12/15/20269:38:50 AM,_
+springroll-io-safe-scale-manager-demo,352,-1
+Automated-QA,6,6
+Last Updated,12/18/20265:28:19 PM,_
